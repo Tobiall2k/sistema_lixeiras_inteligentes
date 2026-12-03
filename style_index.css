@@ -1,0 +1,276 @@
+/* Fonte, espaçamento,  */
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    text-decoration: none;
+}
+.corpo-pagina{
+    background-color: rgb(209, 221, 174);
+}
+/* Menu com os links (nav) */
+.menu{
+    font-size: 13px;
+    text-align: center;
+    background-color: rgb(4, 70, 4);
+    color: aliceblue;
+    padding: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu a{
+    color: rgb(214, 230, 224);
+}
+/* Lado direito, sessão com direcionamento a redes sociais */
+.sessao_redes{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 100px;
+}
+.sessao_redes img {
+    padding-right: 5px;
+}
+.sessao_redes img:hover{
+    transform: scale(1.20);
+}
+/* Centro, sessão com direcionamento a outas páginas */
+.sessao_links{
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    padding-right: 5px;
+    white-space: nowrap
+}
+.sessao_links a:hover{
+    transform: scale(1.20);
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    text-decoration-thickness: 2px; 
+    text-underline-offset: 4px;
+}
+/* Lado esquerdo, sessão com IA, 404 e jogo */
+.sessao_marca{
+    padding-right: 40px;
+}
+.sessao_marca img{
+    padding: 10px;
+}
+.sessao_marca :hover{
+    transform: scale(1.05);
+}
+/* Faixa princial do menu */
+.faixa{ 
+    background-color: rgb(209, 221, 174);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 270;
+}
+.faixa img{
+    width: 22%;
+}
+
+.img_fundo{
+    width: 100%;
+}
+.primeiro-bloco{
+    position: relative;
+    display: inline-block;
+}
+.fundo1 img{
+    display: block;
+    width: 100%; 
+    height: auto;
+    clip-path: ellipse(120% 100% at 80% 0%);
+}
+.sobreposto1{
+    position: absolute;
+    top: 0;   
+    width: 50%;   
+}
+.sobreposto1 h1{
+    padding-top: 100px;
+    padding-left: 100px;
+    color: white;
+}
+.sobreposto1 h3{
+    padding-left: 100px;
+    padding-bottom: 20px;
+    color: rgb(156, 255, 161);
+}
+.sobreposto1 p{
+    padding-left: 100px;
+    color: rgb(255, 255, 255);
+}
+.sobreposto1 img{
+    padding-top: 20px;
+    padding-left: 100px;
+}
+.sobreposto1 :hover{
+    transform: scale(1.02);
+}
+.segundo-bloco{
+    padding-top: 60px;
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    font-size: 25px;
+}
+.segundo-bloco p{
+    padding: 50px;
+    background-color: #044604;
+    border-radius: 33px;
+    color: rgb(194, 207, 145);
+}
+.segundo-bloco :hover{
+    transform: scale(1.01);
+}
+.terceiro-bloco {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    padding-bottom: 100px;
+}
+.background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+    clip-path: ellipse(110% 100% at 95% 110%);
+}
+
+.terceiro-bloco h2{
+    text-align: center;
+    position: absolute;
+    color: rgb(194, 207, 145);
+    padding-top: 100px;
+    top: 15%;
+    left: 60%;
+
+}
+
+.modelo3d {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+
+    top: 60%;
+    left: 75%;
+
+    transform: translate(-50%, -50%);
+
+    background: transparent;
+}
+
+.titulo-quarto-bloco{
+    background-color: #044104;
+    text-align: center;
+    color: rgb(194, 207, 145);
+    padding: 50px;
+}
+
+.carrosel{
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    background-color: #044604;
+}
+.carrosel::-webkit-scrollbar{
+    display: none;
+
+}
+
+.grupo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 20s infinite linear;
+    padding-right: 1em;
+}
+
+.card{
+    flex: 0 0 5em;
+    height: 10em;
+    padding: 1em;
+    background: rgb(128, 136, 98);
+    font-size: 3rem;
+    border-radius: 33px;
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+.quinto-bloco{
+    background-color: #044604;
+    padding: 100px;
+    text-align: center;
+    color: rgb(194, 207, 145);
+    padding: 50px;
+}
+.video iframe{
+    padding: 100px;
+    padding-top: 30px;
+    top: 60%;
+    left: 75%;
+}
+.footer{
+    display: flexbox;
+    background-color: rgb(2, 27, 2);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.footer img{
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.erro_fundo{
+    font-size: 20px;
+    text-align: center;
+    color: #003A79;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('assets/fundo_404.png');
+    background-size: cover;
+    width: 100%;
+    height: 850px;
+}
+.bloco_404{
+    display: flexbox;
+}
+.bloco_404 h1{
+    font-size: 200px;
+}
+.botao_404{
+    display: inline-block;
+    background: #003A79;
+    color: white;
+
+    padding: 15px 30px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.footer_404{
+    display: flexbox;
+    background-color: #003A79;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.footer_404 img{
+    padding-left: 100px;
+    padding-right: 100px;
+}

@@ -1,0 +1,182 @@
+/* Fonte, espaçamento,  */
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    text-decoration: none;
+}
+.corpo-pagina{
+    background-color: #c3cbd6;
+}
+/* Menu com os links (nav) */
+.menu{
+    font-size: 13px;
+    text-align: center;
+    background-color: rgb(4, 70, 4);
+    color: aliceblue;
+    padding: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu a{
+    color: rgb(214, 230, 224);
+}
+/* Lado direito, sessão com direcionamento a redes sociais */
+.sessao_redes{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 100px;
+}
+.sessao_redes img {
+    padding-right: 5px;
+}
+.sessao_redes img:hover{
+    transform: scale(1.20);
+}
+/* Centro, sessão com direcionamento a outas páginas */
+.sessao_links{
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    padding-right: 5px;
+    white-space: nowrap
+}
+.sessao_links a:hover{
+    transform: scale(1.20);
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    text-decoration-thickness: 2px; 
+    text-underline-offset: 4px;
+}
+/* Lado esquerdo, sessão com IA, 404 e jogo */
+.sessao_marca{
+    padding-right: 40px;
+}
+.sessao_marca img{
+    padding: 10px;
+}
+.sessao_marca :hover{
+    transform: scale(1.05);
+}
+/* Faixa princial do menu */
+.faixa{ 
+    background-color: rgb(209, 221, 174);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 270;
+}
+.faixa img{
+    width: 22%;
+}
+
+.div-principal{
+    margin: 70px;
+    width: 100%;
+}
+
+.section-principal{
+    display: flex;
+    justify-content: start;
+}
+
+.section-form{
+    flex: 0.7;
+    width: 35%;
+    border-radius: 8px;
+}
+
+.section-form p{
+    margin-bottom: 20px;
+}
+
+.section-table{
+    flex: 3;
+}
+
+.section-table h2{
+    margin-left: 50px;
+}
+
+.section-table p{
+    margin-left: 50px;
+}
+
+.table-lixeira{
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse; /* Une as bordas da tabela */
+    font-size: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table-lixeira thead{
+    background-color: rgb(4, 70, 4);
+    color: white;
+}
+
+.table-lixeira tbody{
+    background-color: rgb(209, 221, 174);
+    color: rgb(4, 70, 4);
+}
+
+.table-lixeira th, td{
+    padding: 20px;
+}
+
+.section-voltar{
+    display: flex;
+    flex: 0.5;
+    align-items: start;
+}
+
+.section-voltar a{
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: rgb(4, 70, 4);
+    color: white;
+}
+
+.table-lixeira{
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+.form{
+    padding: 30px;
+    background-color: rgb(209, 221, 174);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.duplo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.form input{
+    margin-top: 5px;
+    border: 1px solid #ccd6e2;
+    border-radius: 5px;
+    width: 75%;
+    height: 25px;
+}
+
+.form button{
+    margin-top: 30px;
+    height: 25px;
+    background-color: rgb(4, 70, 4);
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.duplo-input{
+    width: 100%;
+}

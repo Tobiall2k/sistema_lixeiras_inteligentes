@@ -1,0 +1,146 @@
+/* Fonte, espaçamento,  */
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    text-decoration: none;
+}
+.corpo-pagina{
+    background-color: #c3cbd6;
+}
+/* Menu com os links (nav) */
+.menu{
+    font-size: 13px;
+    text-align: center;
+    background-color: rgb(4, 70, 4);
+    color: aliceblue;
+    padding: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu a{
+    color: rgb(214, 230, 224);
+}
+/* Lado direito, sessão com direcionamento a redes sociais */
+.sessao_redes{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 100px;
+}
+.sessao_redes img {
+    padding-right: 5px;
+}
+.sessao_redes img:hover{
+    transform: scale(1.20);
+}
+/* Centro, sessão com direcionamento a outas páginas */
+.sessao_links{
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    padding-right: 5px;
+    white-space: nowrap
+}
+.sessao_links a:hover{
+    transform: scale(1.20);
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    text-decoration-thickness: 2px; 
+    text-underline-offset: 4px;
+}
+/* Lado esquerdo, sessão com IA, 404 e jogo */
+.sessao_marca{
+    padding-right: 40px;
+}
+.sessao_marca img{
+    padding: 10px;
+}
+.sessao_marca :hover{
+    transform: scale(1.05);
+}
+/* Faixa princial do menu */
+.faixa{ 
+    background-color: rgb(209, 221, 174);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 270;
+}
+.faixa img{
+    width: 22%;
+}
+.section-titulo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-radius: 8px;
+    margin: 100px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.section-titulo div{
+    margin: 30px;
+}
+
+.voltar a{
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: rgb(4, 70, 4);
+    color: white;
+}
+
+#mapa{
+    width: 50%;
+    height: 450px;
+    border: 1px solid black;
+}
+
+.mapa-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 75%;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.caixa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+    font-weight: bold !important;
+    color: black !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    line-height: normal !important;
+}
+
+a{
+    text-decoration: none !important;
+}
+
+/* Caso o título esteja dentro de uma seção específica */
+.section-prin h1,
+.section-prin h2,
+.section-prin h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+    color: black !important;
+    font-weight: bold !important;
+}
